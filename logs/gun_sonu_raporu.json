@@ -1,12 +1,12 @@
 {
   "ilk_calisma_zamani": "2026-10-07T20:57:54",
-  "rapor_zamani": "2026-12-10T21:08:56",
-  "gecen_gun_sayisi": 64.01,
-  "bot_kac_kez_calisti": 1093,
+  "rapor_zamani": "2026-12-11T10:59:56",
+  "gecen_gun_sayisi": 64.58,
+  "bot_kac_kez_calisti": 1094,
   "baslangic_bakiye_tl": 100000.0,
-  "guncel_portfoy_degeri_tl": 75324.87,
-  "kar_zarar_tl": -24675.13,
-  "getiri_yuzde": -24.68,
+  "guncel_portfoy_degeri_tl": 82355.86,
+  "kar_zarar_tl": -17644.14,
+  "getiri_yuzde": -17.64,
   "toplam_islem_sayisi": 10,
   "kapanan_islem_sayisi": 4,
   "kazanan_islem": 0,
@@ -18,7 +18,7 @@
     "ETH/USDT": {
       "miktar": 7.741925,
       "ortalama_maliyet": 2373.22,
-      "guncel_fiyat": 1465.05
+      "guncel_fiyat": null
     }
   }
 }
